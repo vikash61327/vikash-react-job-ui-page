@@ -1,0 +1,90 @@
+.main{
+    width: 300px;
+    height: 350px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.main .top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.main .top img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #dadada;
+    object-fit: contain;
+}
+.main .top .btn{
+    display: flex;
+    align-items: center;
+    padding: 3px 8px;
+    border: 1px solid #dadada;
+    border-radius: 5px;
+    background-color: transparent;
+    cursor: pointer;
+    color: #b1b1b1;
+    gap: 3px;
+    font-size: 15px;
+    font-weight: 900;
+}
+.top .btn:active{
+    background-color: #dadada;
+}
+
+
+.main .center{
+    display: flex;
+    flex-direction: column;
+}
+.main .center h3{
+    font-size: 21px;
+    font-weight: 600;
+}
+.main .center h3 span{
+    color: #8b8b8b;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.center .tag{
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+.center .tag h4{
+    background-color: #dadada;
+    padding: 3px 4px;
+    border-radius: 5px;
+    font-weight: 550;
+}
+
+
+
+.bottom {
+    border-top: 2px solid #b1b1b1;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    padding-bottom: 8px;
+}
+.bottom .salary p{
+    color: #b9b4b4;
+}
+.bottom .btn{
+    padding: 7px 9px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+      cursor: pointer;
+}
